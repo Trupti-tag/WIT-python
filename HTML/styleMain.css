@@ -1,0 +1,145 @@
+:root{
+    --background-color:aquamarine;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    background-color: #f8f8f8;
+    padding: 35px 20px;
+}
+
+.cards-container {
+    width: min(900px, 100%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+/* Main card:  */
+.card {
+    width: 100%;
+    height: 250px;
+    background-color: white;
+    overflow: hidden;
+    box-shadow: 0 8px 16px -8px rgba(0, 0, 0, 0.35);
+    border-radius: 6px;
+    display: flex;
+}
+.card:hover {
+    box-shadow: 0 8px 16px -8px rgba(0, 2, 0, 0.75);
+}
+
+/* Left sidebar */
+.card .left-info {
+    width: 108px;
+    height: 100%;
+    flex: 0 0 108px;
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 12px 6px;
+}
+
+
+.card .left-info img {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: #345b7a;
+}
+
+.user-level,
+.user-point {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.24);
+    border-radius: 20px;
+    padding: 4px 8px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/* Right side */
+.card .right-info {
+    width: calc(100% - 108px);
+    height: 100%;
+    min-width: 0;
+
+    position: relative;
+    padding: 14px 32px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.right-info header {
+    text-align: center;
+    margin: 0 0 12px;
+}
+
+.right-info h1 {
+    font-size: 23px;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.user-description {
+    font-family: Helvetica, sans-serif;
+    font-size: 9px;
+    line-height: 1.35;
+    margin: 0;
+}
+
+/* LinkedIn icon */
+.linkedin-link {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    font-size: 32px;
+    line-height: 1;
+}
+
+.linkedin-link a {
+    color: #5b2b91;
+    text-decoration: none;
+}
+
+.linkedin-link a:hover {
+    color: #be8ff6;
+}
+
+/* Sidebar colors for each card */
+.card:nth-child(1) .left-info {
+    background-color: #4039f5;
+}
+
+.card:nth-child(2) .left-info {
+    background-color: #f44336;
+}
+
+.card:nth-child(3) .left-info {
+    background-color: #fff34f;
+}
+
+.card:nth-child(3) .user-level,
+.card:nth-child(3) .user-point {
+    color: white;
+    background-color: rgba(90, 90, 90, 0.30);
+}
+
+.card:nth-child(4) .left-info {
+    background-color: #858585;
+}
+
